@@ -1,0 +1,47 @@
+{
+    "name": "libhdf5",
+    "version": "1.0.0",
+    "description": "HDF5 and NetCDF-4 reader",
+    "filters": [
+        "hdf5dmx"
+    ],
+    "help": "This filter reads the largest array of an HDF5 or NetCDF-4 file, or the picture it holds, and passes it on as NetCDF classic for scigrid, which draws it.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://bevara.ddns.net/sources/libhdf5.accessor",
+    "filter_source": {
+        "hdf5dmx": "dec_hdf5.c"
+    },
+    "extension": {
+        "h5": "img",
+        "hdf5": "img",
+        "he5": "img",
+        "nc4": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "HDF5 (The HDF Group, open specification, BSD-style library); szip as the extended Golomb-Rice coding of CCSDS 121.0-B (libaec, BSD)",
+        "checked": "2026-12-26"
+    }
+}
